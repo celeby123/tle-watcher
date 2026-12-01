@@ -1,16 +1,16 @@
 {
   "units": {
     "635": {
-      "price": 2909,
+      "price": 2774,
       "available_on": "2026-12-27",
-      "display_price": "$2,909.00",
+      "display_price": "$2,774.00",
       "display_available_on": "Available Dec 27th",
       "floor": "Floor 6",
       "plan": "B3",
       "first_seen": "2026-11-19 07:10 AM CST",
-      "last_seen": "2026-11-30 09:30 PM CST"
+      "last_seen": "2026-11-30 09:40 PM CST"
     }
   },
-  "last_run": "2026-11-30 09:30 PM CST",
+  "last_run": "2026-11-30 09:40 PM CST",
   "degraded": false
 }
