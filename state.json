@@ -1,16 +1,296 @@
 {
   "units": {
+    "301": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 3",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "313": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 3",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "331": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 3",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "335": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 3",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "381": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 3",
+      "plan": "B4",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "401": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 4",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "413": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 4",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "431": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 4",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "435": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 4",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "481": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 4",
+      "plan": "B4",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "501": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 5",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "513": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 5",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "531": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 5",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "535": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 5",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "581": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 5",
+      "plan": "B4",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "601": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 6",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "613": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 6",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "631": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 6",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
     "635": {
-      "price": 2774,
-      "available_on": "2026-12-27",
-      "display_price": "$2,774.00",
-      "display_available_on": "Available Dec 27th",
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
       "floor": "Floor 6",
       "plan": "B3",
       "first_seen": "2026-11-19 07:10 AM CST",
-      "last_seen": "2026-12-15 04:30 PM CST"
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "681": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 6",
+      "plan": "B4",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "701": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 7",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "713": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 7",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "731": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 7",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "735": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 7",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "781": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 7",
+      "plan": "B4",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "801": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 8",
+      "plan": "A11",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "813": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 8",
+      "plan": "A12",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "831": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 8",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
+    },
+    "835": {
+      "price": null,
+      "available_on": null,
+      "display_price": "\u2014",
+      "display_available_on": "\u2014",
+      "floor": "Floor 8",
+      "plan": "B3",
+      "first_seen": "2026-12-15 04:40 PM CST",
+      "last_seen": "2026-12-15 04:40 PM CST"
     }
   },
-  "last_run": "2026-12-15 04:30 PM CST",
+  "last_run": "2026-12-15 04:40 PM CST",
   "degraded": false
 }
